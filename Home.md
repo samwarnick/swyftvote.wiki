@@ -6,7 +6,9 @@ The purpose of swyftvote is to make the responsibility of voter research easier.
 
 # Describe the Function
 ## Poll
-
+The poll is the meat of the project.  Through the poll, you get matched to a candidate you should vote for based on your preferences.  
+![](http://i.imgur.com/3rEjGgT.png)
+The poll right now consists of quotes from candidates.  The user then selects their level of agreement with each of the quotes.  These responses are then stored with their demographic data in the database to collect demographics for each user and their feelings toward each of the candidates.  
 # Database Schema 
 When a user registers with swyftvote, a User object is added to the database, which holds their username, encrypted password, and demographic information.
 
