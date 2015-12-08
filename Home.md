@@ -4,6 +4,9 @@ Welcome to the 360group wiki!
 
 The purpose of swyftvote is to make the responsibility of voter research easier.  Instead of sifting through the endless articles, interviews, and speeches swyftvote gives its users access to direct quotes from the various candidates that illustrate their individual positions.  Users are asked to rate each statement, and based upon their answers, they will be matched with the candidate that most closely shares their views.  
 
+# Describe the Function
+## Poll
+
 # Database Schema 
 When a user registers with swyftvote, a User object is added to the database, which holds their username, encrypted password, and demographic information.
 
