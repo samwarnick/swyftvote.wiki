@@ -12,6 +12,17 @@ The poll right now consists of quotes from candidates.  The user then selects th
 # Database Schema 
 When a user registers with swyftvote, a User object is added to the database, which holds their username, encrypted password, and demographic information.
 
+##Candidates
+The candidates page shows all of the candidates and how they are polling.  
+![](http://i.imgur.com/Yk7Xar1.png)
+When you click on a candidate, you can see a bio for them as well as their Facebook page.  Here you can learn more about the candidate you are matched with, as well as all the other candidates.  
+
+##Issues
+
+##Demographics
+
+##Login/Register 
+
 **User Scheme:**
 
 ```
