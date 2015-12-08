@@ -19,6 +19,8 @@ When you click on a candidate, you can see a bio for them as well as their Faceb
 ##Issues
 
 ##Demographics
+![](http://i.imgur.com/oG2sCcf.png)
+The demographics part of the site lets users see how other users are responding to the questions.  You can see who the majority of the people are matched with and view their matches by age, gender, state, or race.
 
 ##Login/Register 
 # Database Schema 
