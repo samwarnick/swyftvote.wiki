@@ -62,5 +62,6 @@ rating: int
 # Future Work  
 * Make the structure of our app more abstract so that it could be applied to any election on any level in any country.  
 * Provide local information such as voter registration information, location and time of caucuses, candidate speech schedules, etc.  
-* Our current candidate matching algorithm could also be enhanced with various transformations based on the strength of an individual users   
+* Our current candidate matching algorithm could also be enhanced with various transformations based on the strength of an individual users  
+* The poll would ideally choose 20 questions at random and you could keep going and answering more questions if you want a more accurate result. 
 
