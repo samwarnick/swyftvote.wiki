@@ -31,7 +31,7 @@ Login/Register uses JSON web tokens for logging in.
 Once you register, you store a token that the server remembers.  When you want to do anything that requires a login, you have the token ready to give to the server to prove it's you.
 
 # Database Schema 
-When a user registers with swyftvote, a User object is added to the database, which holds their username, encrypted password, and demographic information.
+When a user registers with swyftvote, a User object is added to the database, which holds their username, encrypted password, the candidate they have matched with, and demographic information.
 
 **User Scheme:**
 
@@ -53,7 +53,7 @@ candidate: string
 }
 ```
 
-Each statement from a candidate gets its own statement object in the database which holds three fields: the candidate who gave the statement, the actual statement, and then every rating given to the statement.  
+Each statement from a candidate gets its own statement object in the database which holds four fields: the candidate who gave the statement, the actual statement, the issue that the quote addresses, and then every rating given to the statement.  
 
 **Statement Scheme:**
 
@@ -62,6 +62,8 @@ Each statement from a candidate gets its own statement object in the database wh
 candidate: string
 
 quote: string
+
+issue: string
 
 raw: [ Raw_Answer1, Raw_Answer2, ...]
 }
