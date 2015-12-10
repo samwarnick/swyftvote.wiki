@@ -17,12 +17,19 @@ The candidates page shows all of the candidates and how they are polling.
 When you click on a candidate, you can see a bio for them as well as their Facebook page.  Here you can learn more about the candidate you are matched with, as well as all the other candidates.  
 
 ##Issues
+The issues page shows all of the issues for the election.
+//this is where you need to put the image
+When you click on an issue, you see all of the candidates' position on that issue.  When you click on a candidate quote, you get linked to the candidate page to see a synopsis of the candidate.
 
 ##Demographics
 ![](http://i.imgur.com/oG2sCcf.png)
 The demographics part of the site lets users see how other users are responding to the questions.  You can see who the majority of the people are matched with and view their matches by age, gender, state, or race.
 
 ##Login/Register 
+Login/Register uses JSON web tokens for logging in.
+//insert image here
+Once you register, you store a token that the server remembers.  When you want to do anything that requires a login, you have the token ready to give to the server to prove it's you.
+
 # Database Schema 
 When a user registers with swyftvote, a User object is added to the database, which holds their username, encrypted password, and demographic information.
 
