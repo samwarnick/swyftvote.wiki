@@ -94,3 +94,5 @@ rating: int
 * The poll would ideally choose 20 questions at random and you could keep going and answering more questions if you want a more accurate result. 
 * Add the ability to constantly update the database with new statements by candidates.
 * Notify the users of new polls that they can take.
+* Add more perk features for those who choose to register with the site.
+* Enhance the database so that group data can be more readily accessed.
