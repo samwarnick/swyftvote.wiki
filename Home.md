@@ -18,8 +18,8 @@ When you click on a candidate, you can see a bio for them as well as their Faceb
 
 ##Issues
 The issues page shows all of the issues for the election.
-//this is where you need to put the image
-When you click on an issue, you see all of the candidates' position on that issue.  When you click on a candidate quote, you get linked to the candidate page to see a synopsis of the candidate.
+![](http://i.imgur.com/kDuAqfD.png?1)
+When you click on an issue, you see statements that candidates have made about that issue.  When you click on a candidate quote, you get linked to the candidate page to see a synopsis of the candidate.
 
 ##Demographics
 ![](http://i.imgur.com/oG2sCcf.png)
@@ -90,4 +90,3 @@ rating: int
 * Provide local information such as voter registration information, location and time of caucuses, candidate speech schedules, etc.  
 * Our current candidate matching algorithm could also be enhanced with various transformations based on the strength of an individual users  
 * The poll would ideally choose 20 questions at random and you could keep going and answering more questions if you want a more accurate result. 
-
