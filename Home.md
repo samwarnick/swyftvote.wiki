@@ -27,7 +27,7 @@ The demographics part of the site lets users see how other users are responding 
 
 ##Login/Register 
 Login/Register uses JSON web tokens for logging in.
-![](http://imgur.com/Qc4yAe1)
+![](http://i.imgur.com/Qc4yAe1)
 Once you register, you store a token that the server remembers.  When you want to do anything that requires a login, you have the token ready to give to the server to prove it's you.
 
 # Database Schema 
