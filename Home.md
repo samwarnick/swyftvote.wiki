@@ -100,4 +100,4 @@ rating: int
 * Enhance the database so that group data can be more readily accessed.
 * Cover more issues, more statements.
 * Allow users to submit quotes.
-* Add functionality to the charts for results by age, gender, race and state.
+* Add functionality to the charts for results by age, gender, race and state (currently the data sets do not change, only the title).
