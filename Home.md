@@ -98,4 +98,5 @@ rating: int
 * Notify the users of new polls that they can take.
 * Add more perk features for those who choose to register with the site.
 * Enhance the database so that group data can be more readily accessed.
+* Cover more issues, more statements.
 * Allow users to submit quotes.
