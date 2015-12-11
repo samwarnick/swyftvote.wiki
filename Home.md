@@ -23,7 +23,7 @@ When you click on an issue, you see statements that candidates have made about t
 
 ##Demographics
 ![](http://i.imgur.com/oG2sCcf.png)
-The demographics part of the site lets users see how other users are responding to the questions.  You can see who the majority of the people are matched with and view their matches by age, gender, state, or race.
+The demographics part of the site lets users see their best matching candidate and shows a chart displaying how closely they match the other candidates.
 
 ##Login/Register 
 Login/Register uses JSON web tokens for logging in.
@@ -100,3 +100,4 @@ rating: int
 * Enhance the database so that group data can be more readily accessed.
 * Cover more issues, more statements.
 * Allow users to submit quotes.
+* Add functionality to the charts for results by age, gender, race and state.
